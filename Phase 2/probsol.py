@@ -17,3 +17,5 @@ print(f"Tip is {add_tip(bill,percent)}")
 total = add_tip(bill,percent) + bill
 
 print(f"Amount per person is {split(total,people)}")
+
+# commit farming
