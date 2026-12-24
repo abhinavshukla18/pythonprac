@@ -9,3 +9,8 @@ while True:
     except StopIteration:
         break
     print(x)
+
+
+# THIS IS SAME AS :-
+#for x in [10,20,30]
+#print(x)
