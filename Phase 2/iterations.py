@@ -43,5 +43,8 @@ while True:
 # for n in CountUpTo:
 #     print(n)
 
+#   the for loop calls __iter__ (gets self ), then __next__ again and again — each call returns
+#   current and bumps it — until current > limit , when StopIteration ends the loop. Exactly the machinery from #25, now
+#    yours.
 
 
