@@ -1,6 +1,5 @@
 # this is for ITERATIONS, mainly for iterables and iterators:-
 
-
 # Iterables : jisko Iterate karna hai. 
 #       for eg. tuple, set, list
 
@@ -25,5 +24,5 @@ while True:
 #for x in [10,20,30]
 #print(x)
 
-#commit larp
+# This is simple to understand. We can also create our own Iterators
 
