@@ -1,7 +1,9 @@
 # this is for ITERATIONS, mainly for iterables and iterators:-
 
 
-# Iterables : jisko Iterate karna hai.
+# Iterables : jisko Iterate karna hai. 
+#       for eg. tuple, set, list
+
 
 nums = [10,12,25,35,59]
 
