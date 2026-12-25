@@ -4,6 +4,7 @@
 # Iterables : jisko Iterate karna hai. 
 #       for eg. tuple, set, list
 
+#Iterator : Jo Iterate karta hai.
 
 nums = [10,12,25,35,59]
 
