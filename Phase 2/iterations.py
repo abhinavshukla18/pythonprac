@@ -26,3 +26,20 @@ while True:
 
 # This is simple to understand. We can also create our own Iterators.
 
+# Creating our own Interator:-
+
+class CountUpTo:
+    def __init__(self, limit):
+        self.limit = limit
+        self.current = 1 # track where we are
+    def __iter__(self):
+        return self # the object is its own iterator
+    def __next__(self):
+        if self.current > self.limit:
+            raise StopIteration # no more items → signal "done"
+            value = self.current
+            self.current += 1 # move forward for next time
+            return value
+for n in CountUpTo:
+    print(n)
+
