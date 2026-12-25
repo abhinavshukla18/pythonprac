@@ -24,5 +24,5 @@ while True:
 #for x in [10,20,30]
 #print(x)
 
-# This is simple to understand. We can also create our own Iterators
+# This is simple to understand. We can also create our own Iterators.
 
