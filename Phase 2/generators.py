@@ -4,11 +4,11 @@
 
 # Generator version for "CountUpTo":-
 
-def count_up_to(limit):
-    current = 1
-    while current <= limit:
-        yield current   
-        current += 1
-
-for n in count_up_to(3):
-print(n)
+# def count_up_to(limit):
+#     current = 1
+#     while current <= limit:
+#         yield current   
+#         current += 1
+# 
+# for n in count_up_to(3):
+# print(n)
