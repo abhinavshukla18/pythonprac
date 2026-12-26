@@ -14,3 +14,6 @@
 # print(n)
 
 # We use "YIELD" instead of "return" in Generators
+# Advantages :-
+
+# -> Pauses the function, keeps it alive
