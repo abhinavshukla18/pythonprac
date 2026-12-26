@@ -18,3 +18,4 @@
 
 # -> Pauses the function, keeps it alive
 # -> Remembers all local variables
+# -> Sends back many values, one per call
