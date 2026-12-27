@@ -9,18 +9,18 @@
 
 #   example: Timer:--
 
-import time
-
-class Timer:
-    def __enter__(self):
-        self.start = time.time() # note the start time
-        return self # this becomes the value after "as"
-
-    def __exit__(self, exc_type, exc_value, traceback):
-        end = time.time()
-        print(f"Took {end - self.start:.2f}s")
-        return False # False = don't hide any error
-
-with Timer() as t:
-    total = sum(range(10_000_000))
-print("Total:", total)
+#import time
+#
+#class Timer:
+#    def __enter__(self):
+#        self.start = time.time() # note the start time
+#        return self # this becomes the value after "as"
+#
+#    def __exit__(self, exc_type, exc_value, traceback):
+#        end = time.time()
+#        print(f"Took {end - self.start:.2f}s")
+#        return False # False = don't hide any error
+#
+#with Timer() as t:
+#    total = sum(range(10_000_000))
+#print("Total:", total)
